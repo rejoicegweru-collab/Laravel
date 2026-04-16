@@ -1,0 +1,14 @@
+{
+    "name": "rejoice/test",
+    "description": "paccheto di testo",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Rejoice\\Test\\": "src/"
+        }
+    },
+    "minimum-stability": "beta",
+    "require": {
+        "monolog/monolog": "^3.10"
+    }
+}
