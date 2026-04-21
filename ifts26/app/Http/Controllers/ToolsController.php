@@ -76,5 +76,29 @@ class ToolsController extends Controller
             return response()->json(['message' => 'Tool non trovata'], 404);
         }
     }
-}
 
+//     public function count (){
+//         $count_tools = 0;
+//      $tools = DB::query()->select('id', 'name', 'price','color')->from('tools')->get();
+//      if ($tools) {
+// foreach ($tools as $key => $value) {
+//     $count_tools++;
+// }
+          
+//         } else {
+//             return response()->json(['message' => 'Tool non trovata'], 404);
+//         }
+//         return $count_tools;
+       
+        
+//     }
+
+   public function count()
+    {
+        $count = DB::table('tools')->count();
+        return response()->json(['count' => $count]);
+    }
+}
+    
+
+ 
