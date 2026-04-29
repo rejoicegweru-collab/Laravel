@@ -1,0 +1,2 @@
+docker build -t school-app .
+docker run -p 8010:8000 --name cont-school-app --network ss-net2 school-app
